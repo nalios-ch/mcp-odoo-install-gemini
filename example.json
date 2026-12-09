@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "odoo": {
+      "command": "C:\\Users\\TonNom\\.local\\bin\\uvx.exe",
+      "args": [
+        "--python",
+        "3.12",
+        "mcp-server-odoo@0.9.0"
+      ],
+      "env": {
+        "ODOO_URL": "https://client.odoo.com",
+        "ODOO_DB": "nom-technique-de-la-base",
+        "ODOO_USER": "prenom.nom@client.com",
+        "ODOO_API_KEY": "ta_cle_api",
+        "ODOO_YOLO": "true",
+        "ODOO_RPC_TRANSPORT": "xmlrpc",
+        "ODOO_MCP_DEFAULT_LIMIT": "100",
+        "ODOO_MCP_MAX_LIMIT": "1000",
+        "UV_LINK_MODE": "copy"
+      }
+    }
+  }
+}
